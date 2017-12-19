@@ -4,7 +4,6 @@ This week we will learn the basics of Java, a programming language. This guide w
 # New Concepts
 ### Printing on the Screen
 ### Mathematical Expressions
-### Logical Expressions
 ### Data Types
 ### String Concatenation
 ### Storing Values in Variables
