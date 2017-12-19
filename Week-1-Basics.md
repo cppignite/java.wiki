@@ -9,6 +9,6 @@ This week we will learn the basics of Java, a programming language. This guide w
 ### String Concatenation
 ### Storing Values in Variables
 
-# Let's Get Started
-### Step 1: Let's print something on our screen!
-TBA
+# Let's Get Started - Put Everything Together!
+### Step 1: 
+TBA - figure out an exercise that uses every concept
