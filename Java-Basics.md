@@ -4,14 +4,27 @@ This week we will learn the basics of Java, a programming language. This guide w
 # New Concepts
 ### Printing on the Screen
 System.out.println() is a Java statement that allows us to display messages on screen.
+
 For example:
 ```java
-> public static void main(String[] args) {
->    System.out.println("Hello World");
+> public class HelloWorld {
+>    public static void main(String[] args) {
+>       System.out.println("Hello World");
+>    }
 > }
 
 Hello World
 ```
+
+Your java program will most likely look a little something like the example above.  
+
+`public class HelloWorld` is what's called a **class header**.  Class names are usually written with the first letter of every word capitalized; e.g. `public class TestClass`.
+
+`public static void main(String[] args)` is your **main method**.  The main method is always written in this format.
+
+We'll be going over what each keyword stands for later.  For now just know that your program must have a **class** and a **main method** to run.
+
+
 ### Mathematical Expressions
 Java can be used to interpret basic mathematical expressions.
 ```java
@@ -33,9 +46,11 @@ Assume A = 4 and B = 2
 | --              | Decrement          | A-- = 3      |
 
 ### Data Types
-In order to process data, computers need it to be organized by specific type.  A word is different from a number and to determine the difference between the two we use data types to specify which one is which so we can process it accordingly.  Java contains 8 primitive data types, primitive meaning that they are predefined in the language.  
+In order to process data, computers need it to be organized by specific type.  A word is different from a number and to determine the difference between the two we use data types to specify which one is which so we can process it accordingly.  Java contains 8 **primitive data types**, primitive meaning that they are predefined in the language.  
 
-Of the 8, 4 deal with integer numbers and 2 deal with decimal numbers.
+Outside the realm of data types that are predefined are **reference data types**.  An example of such would be the String data type which lets you hold sentences or strings within it; e.g. "Hello World" is a string.  There is a separate page introducing strings in the wiki.
+
+Of the 8 primitives, 4 deal with integer numbers and 2 deal with decimal numbers.
 #### Integer Data Types
 Integers are whole numbers that can be positive, negative, or zero.  The main difference between the 4 integer types is the range of numbers you can use.
 
@@ -62,8 +77,40 @@ The char data type holds characters.  This basically means the alphabet: A-Z, a-
 #### boolean
 Last but not least, the boolean data type.  This can only hold one of two possible values: true or false.  The default value of the data type is set to false.
 
-### String Concatenation
 ### Storing Values in Variables
+Now that you're aware of the different data types available, you can assign values to variables.  
+
+What is a **variable**?  Variables are placeholders for data.  It's no different than a variable in algebra where for example, x = 5.
+
+Here's what it looks like in java:
+
+```java
+> int x = 5;
+> double pi = 3.14;
+> char myVariable = 'x';
+```
+
+In order to set a variable, you must first declare it's type.  If you want to assign an integer you would use `int` followed by the variable name.  `int myVariableName = 10` is the result.  Now `myVariableName` holds the value of 10.  You can also assign a variable to a variable like in the example below.
+
+```java
+> public class CirleArea {
+>    public static void main(String[] args) {
+>       double pi = 3.14159;
+>       double radius = 10;
+>       // You can also just declare the name of the variable  
+>       // without setting it equal to anything to use later on
+>       double area;
+>       // A = pi * r^2
+>       area = pi * radius * radius;
+>       // Prints out the resulting value
+>       System.out.println(area);
+>    }
+> }
+
+314.159
+```
+### String Concatenation
+
 
 # Let's Get Started - Put Everything Together!
 ### Step 1: 
