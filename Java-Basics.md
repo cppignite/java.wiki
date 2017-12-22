@@ -150,6 +150,8 @@ The value of x is: 5
 
 For more information on string manipulation visit [this wiki page](https://github.com/cppignite/java/wiki/Strings).
 
+### Input/Output
+TALK ABOUT SCANNER 
 # Let's Get Started - Put Everything Together!
 ### Step 1: 
 Create a program that calculates and prints out the perimeter of a 5 x 5 square.
