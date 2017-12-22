@@ -4,6 +4,7 @@ This week we will learn the basics of Java, a programming language. This guide w
 * [Mathematical Expressions](https://github.com/cppignite/java/wiki/Java-Basics/_edit#mathematical-expressions)
 * [Storing Values in Variables](https://github.com/cppignite/java/wiki/Java-Basics/_edit#storing-values-in-variables)
 * [String concatiation](https://github.com/cppignite/java/wiki/Java-Basics/_edit#string-concatenation)
+* [Input/Output](https://github.com/cppignite/java/wiki/Java-Basics/_edit#inputoutput)
 # New Concepts
 ### Printing on the Screen
 System.out.println() is a Java statement that allows us to display messages on screen.
@@ -154,9 +155,11 @@ For more information on string manipulation visit [this wiki page](https://githu
 TALK ABOUT SCANNER 
 # Let's Get Started - Put Everything Together!
 ### Step 1: 
-Create a program that calculates and prints out the perimeter of a 5 x 5 square.
+Create a program that asks the user for the size of a square and then calculates and outputs area and perimeter.
 
 Output should look like this:
 ```java
+Size of square:
+10
 Area: 100
 Perimeter: 40
