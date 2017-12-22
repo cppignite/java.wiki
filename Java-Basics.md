@@ -1,6 +1,9 @@
 # Overview
 This week we will learn the basics of Java, a programming language. This guide will walk you through how to write your first Java program as well as how to compile and run your code.
-
+* [Printing on the Screen](https://github.com/cppignite/java/wiki/Java-Basics/_edit#printing-on-the-screen)
+* [Mathematical Expressions](https://github.com/cppignite/java/wiki/Java-Basics/_edit#mathematical-expressions)
+* [Storing Values in Variables](https://github.com/cppignite/java/wiki/Java-Basics/_edit#storing-values-in-variables)
+* [String concatiation](https://github.com/cppignite/java/wiki/Java-Basics/_edit#string-concatenation)
 # New Concepts
 ### Printing on the Screen
 System.out.println() is a Java statement that allows us to display messages on screen.
@@ -92,8 +95,10 @@ Here's what it looks like in java:
 
 In order to set a variable, you must first declare it's type.  If you want to assign an integer you would use `int` followed by the variable name.  `int myVariableName = 10` is the result.  Now `myVariableName` holds the value of 10.  You can also assign a variable to a variable like in the example below.
 
+You can find this code example under **1 - Basics** file in the repository.
+
 ```java
-> public class CirleArea {
+> public class CircleArea {
 >    public static void main(String[] args) {
 >       double pi = 3.14159;
 >       double radius = 10;
@@ -110,8 +115,46 @@ In order to set a variable, you must first declare it's type.  If you want to as
 314.159
 ```
 ### String Concatenation
+Using the `System.out.println()` statement you can not only print out words but also whatever is stored in a variable.  Sometimes you may need to combine information and print out a string as well as some data.  This is done by concatenation.
 
+To concatenate two separate sets of data you use the `+` symbol
+
+For example:
+
+```java
+> String hi = "Hello World!";
+> String age = "This is my 3rd program!";
+> System.out.println(hi + age);
+
+Hello world!This is my 3rd program!
+```
+
+What if you wanted a space between the two sentences?  You can either add one in the actual string, or you can add one within the print statement:
+
+```java
+> String hi = "Hello World!";
+> String age = "This is my 3rd program!";
+> System.out.println(hi + " " + age);
+
+Hello world! This is my 3rd program!
+```
+
+In Java, you can also concatenate together different data types.  So say you wanted to print out a string as well as a variable you declared earlier, this is how you would do it:
+
+```java
+> int x = 5;
+> System.out.println("The value of x is: " + x);
+
+The value of x is: 5
+```
+
+For more information on string manipulation visit [this wiki page](https://github.com/cppignite/java/wiki/Strings).
 
 # Let's Get Started - Put Everything Together!
 ### Step 1: 
-TBA - figure out an exercise that uses every concept
+Create a program that calculates and prints out the perimeter of a 5 x 5 square.
+
+Output should look like this:
+```java
+Area: 100
+Perimeter: 40
