@@ -1,1 +1,15 @@
-Welcome to the java wiki!
+![](http://i.imgur.com/DANZ96H.png)
+IgniteCS is an after school program that aims to expose high school students to Computer Science in a fun and friendly environment. Please feel free to browse our pictures available on [Facebook].(https://www.facebook.com/cppignite) This repository stores an ignite series based solely on java related lessons.
+
+We have several lessons available for public use: 
+### Lessons
+* [Install Eclipse](https://github.com/cppignite/java/wiki/Install-Eclipse-IDE)
+* [1 - Java Basics](https://github.com/cppignite/java/wiki/Java-Basics)
+  * [1a - Strings](https://github.com/cppignite/java/wiki/Strings)
+* [2 - Decision Making](https://github.com/cppignite/java/wiki/Decision-Making)
+
+### Contact
+* [website](www.cpp.edu/~ignite)
+* [email](mailto:ignite@cpp.edu?Subject=Hello%20from%20Github!)
+
+[![](http://cppignite.com/images/googleLogo.png)](https://ignitecs.withgoogle.com/)
