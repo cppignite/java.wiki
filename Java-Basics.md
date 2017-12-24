@@ -1,10 +1,10 @@
 # Overview
 This week we will learn the basics of Java, a programming language. This guide will walk you through how to write your first Java program as well as how to compile and run your code.
-* [Printing on the Screen](https://github.com/cppignite/java/wiki/Java-Basics/_edit#printing-on-the-screen)
-* [Mathematical Expressions](https://github.com/cppignite/java/wiki/Java-Basics/_edit#mathematical-expressions)
-* [Storing Values in Variables](https://github.com/cppignite/java/wiki/Java-Basics/_edit#storing-values-in-variables)
-* [String concatiation](https://github.com/cppignite/java/wiki/Java-Basics/_edit#string-concatenation)
-* [Input/Output](https://github.com/cppignite/java/wiki/Java-Basics/_edit#inputoutput)
+* [Printing on the Screen](https://github.com/cppignite/java/wiki/Java-Basics#printing-on-the-screen)
+* [Mathematical Expressions](https://github.com/cppignite/java/wiki/Java-Basics#mathematical-expressions)
+* [Storing Values in Variables](https://github.com/cppignite/java/wiki/Java-Basics#storing-values-in-variables)
+* [String concatiation](https://github.com/cppignite/java/wiki/Java-Basics#string-concatenation)
+* [Input/Output](https://github.com/cppignite/java/wiki/Java-Basics#inputoutput)
 # New Concepts
 ### Printing on the Screen
 System.out.println() is a Java statement that allows us to display messages on screen.
