@@ -152,7 +152,45 @@ The value of x is: 5
 For more information on string manipulation visit [this wiki page](https://github.com/cppignite/java/wiki/Strings).
 
 ### Input/Output
-TALK ABOUT SCANNER 
+We've gone over how to use `System.out.println()` to output information on screen.  In this section you'll learn how to take in inputs from a user to use in your program.
+
+In order to get input from a user, we must make use of the `Scanner` class.  `Scanner` however is not part of the original package.  This means that we must import it:
+
+```java
+> import java.util.Scanner;
+> 
+> public class Example {
+>    public static void main(String[] args) {
+>       Scanner kb = new Scanner(System.in);
+>  ...
+```
+
+In this example, we imported the Scanner class and in the main method we declare and initialize the Scanner object.
+
+We can now use the Scanner's many methods to detect various inputs.  For example, if you wanted to ask a user their age and receive their input it would look a little something like this:
+
+```java
+> import java.util.Scanner;
+>
+> public class Example {
+>    public static void main(String[] args) {
+>        // declare and initialize Scanner
+>        Scanner kb = new Scanner(System.in);
+>        // ask user for input
+>        System.out.print("Please enter your age: ");
+>        // declare an integer for age and receive input using Scanner's nextInt() method
+>        int age = kb.nextInt();
+>        // output age
+>        System.out.println("You are " + age + " years old");
+>        // close Scanner
+>        kb.close();
+>     }
+> }
+
+Please enter your age: 9001
+You are 9001 years old
+```
+
 # Let's Get Started - Put Everything Together!
 ### Step 1: 
 Create a program that asks the user for the size of a square and then calculates and outputs area and perimeter.
