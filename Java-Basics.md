@@ -191,6 +191,7 @@ Please enter your age: 9001
 You are 9001 years old
 ```
 
+There are many more methods for the Scanner class that allow you to detect inputs for different things.  You can use your IDE to explore the different methods that are available to you.
 # Let's Get Started - Put Everything Together!
 ### Step 1: 
 Create a program that asks the user for the size of a square and then calculates and outputs area and perimeter.
