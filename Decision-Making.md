@@ -1,6 +1,10 @@
 # Overview
 This week we will learn the basics of decision making in Java and the different comparison operators used by Java. This guide will help you create a program that will act in different ways based on certain conditions.
 
+* [Comparison operators](https://github.com/cppignite/java/wiki/Decision-Making#comparison-operators)
+* [If/Else](https://github.com/cppignite/java/wiki/Decision-Making#ifelse)
+* [Else if](https://github.com/cppignite/java/wiki/Decision-Making#else-if)
+* [While loop](https://github.com/cppignite/java/wiki/Decision-Making#while-loop)
 # New Concepts
 ### Comparison operators
 Java has several different comparison operators
