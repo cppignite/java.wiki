@@ -7,6 +7,7 @@ Let's break down every part of that statement
 ### static
 ### void, int, double, String
 ### return Statement
+### Arguments and Parameters
 ### Local vs Global Scope
 
 # Activity
