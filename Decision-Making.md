@@ -202,6 +202,8 @@ The reason being is that == checks for reference whereas .equals() check for val
 You will learn more about this when learning about objects.
 
 The ! operator can be used as NOT when comparing statements
+
+For example:
 ```java
 > public class NotUsage{
 >    public static void main(String[] args) {
