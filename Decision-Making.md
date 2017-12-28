@@ -130,3 +130,85 @@ continuously executed until the while loop condition was fulfilled.
 Notice how the system did not print 5. The reason is because the while loop condition is:
  while x DOES NOT equal 5.
 Once x became 5 the loop condition was broken.
+
+### Extra Info
+When using If/Else statements, "Else" statements are not always required; however, "If" statements are required before using "Else" statements.
+
+For example:
+```java
+> public class IfElse2{
+>    public static void main(String[] args) {
+>       int x = 5;
+>       int y = 6;
+>       if (x > y)
+>          System.out.println("X is greater than y");
+>    }
+> }
+
+Will run successfully
+```
+
+For example:
+```java
+> public class ElseStatement{
+>    public static void main(String[] args) {
+>       int x = 5;
+>       int y = 6;
+>       else
+>          System.out.println("X is less than y");
+>    }
+> }
+
+Will crash and burn
+```
+
+Normal comparison operators will not work when comparing strings
+For example:
+```java
+> public class CompareString{
+>    public static void main(String[] args) {
+>       String x = new String("statement 1");
+>       String y = new String("statement 1");
+>       if (x == y)
+>          System.out.println("X is the same as y");
+>       else
+>          System.out.println("X is not the same as y");
+>    }
+> }
+
+X is not the same as y
+```
+
+To compare strings use the ".equals()" 
+For example:
+```java
+> public class CompareString2{
+>    public static void main(String[] args) {
+>       String x = new String("statement 1");
+>       String y = new String("statement 1");
+>       if (x.equals(y))
+>          System.out.println("X is the same as y");
+>       else
+>          System.out.println("X is not the same as y");
+>    }
+> }
+
+X is the same as y
+```
+
+The reason being is that == checks for reference whereas .equals() check for value stored within.
+You will learn more about this when learning about objects.
+
+The ! operator can be used as NOT when comparing statements
+```java
+> public class NotUsage{
+>    public static void main(String[] args) {
+>       int x = 5;
+>       int y = 6;
+>       if (!(x > y))
+>          System.out.println("X is not greater than y");
+>    }
+> }
+
+Will print X is not greater than y
+```
