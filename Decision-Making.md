@@ -181,6 +181,7 @@ X is not the same as y
 ```
 
 To compare strings use the ".equals()" 
+
 For example:
 ```java
 > public class CompareString2{
