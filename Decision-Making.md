@@ -17,7 +17,7 @@ Java has several different comparison operators
 | <=              | Greater Than Or Equal  | X <=         |
 | ==              | Equal                  | X == Y       | 
 | !=              | Does Not Equal         | X != Y       |
-| ||              | Or                     | X || Y       |
+| "||"            | Or                     | X || Y       |
 | &&              | AND                    | X && Y       |
 
 ### If/Else
