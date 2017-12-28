@@ -163,6 +163,7 @@ Will crash and burn
 ```
 
 Normal comparison operators will not work when comparing strings
+
 For example:
 ```java
 > public class CompareString{
