@@ -17,8 +17,6 @@ Java has several different comparison operators
 | <=              | Greater Than Or Equal  | X <=         |
 | ==              | Equal                  | X == Y       | 
 | !=              | Does Not Equal         | X != Y       |
-| "||"            | Or                     | X || Y       |
-| &&              | AND                    | X && Y       |
 
 ### If/Else
 The If/Else statement is used by Java to determine whether it should run a line (or lines) of code or not.
