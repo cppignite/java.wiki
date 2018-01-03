@@ -56,6 +56,7 @@ So we declare a method's return type in its method declaration. Within the body 
 >       return a + b; // this function will return the same value 
 >    }
 > 
+```
 
 The data type of the return value must match the method's declared return type.
 
@@ -68,7 +69,7 @@ i.e. - you can't return an integer value from a method declared to return a bool
 >       return false; // this function is invalid ; add needs to return an integer
 >    }
 > 
-
+```
 ### Arguments and Parameters
 ### Local vs Global Scope
 
