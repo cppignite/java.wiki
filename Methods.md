@@ -43,6 +43,32 @@ It should also be noted that a method can only have one return type.
 
 In the example above, we have a method takes two **integer** numbers and returns their integer sum.  
 ### return Statement
+So we declare a method's return type in its method declaration. Within the body of the method, you use the **return** statement to return the value.
+
+```java
+>    public static int add(int a, int b) {
+>       int c = a + b;
+>       return c; // this function add will return the value stored in c
+>    }
+>  
+>    public static int add(int a, int b) {
+>       int c = a + b;
+>       return a + b; // this function will return the same value 
+>    }
+> 
+
+The data type of the return value must match the method's declared return type.
+
+
+If you try to return a value from a method that is declared void, you will get a compiler error.
+i.e. - you can't return an integer value from a method declared to return a boolean.
+
+```java
+>    public static int add(int a, int b) {
+>       return false; // this function is invalid ; add needs to return an integer
+>    }
+> 
+
 ### Arguments and Parameters
 ### Local vs Global Scope
 
