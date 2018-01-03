@@ -47,7 +47,7 @@ In the example above, we have a method takes two **integer** numbers and returns
 ### Local vs Global Scope
 
 # Activity
-### Binary Search
+### Guess the Number Game
 
 # Summary
 # Practice Problems
