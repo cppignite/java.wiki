@@ -71,6 +71,36 @@ i.e. - you can't return an integer value from a method declared to return a bool
 > 
 ```
 ### Arguments and Parameters
+We can pass values to our methods so that actions can be done with this value. When we defined our functions, we use **parameters** to reference those values.
+```java
+>
+>    //this function requires two parameters as inputs; a and b
+>    public static int add(int a, int b) {
+>       return false; 
+>    }
+> 
+```
+
+Lets say we now want to use this 'add' method to use in our program. Lets say we want to add the price of two fruits,'apple' and 'orange', and store the value in a variable called 'total'.
+
+Do do so, we would call the method 'add' in our code, and pass the values of the variables as **arguments**.Arguments are the actual values of variables that gets passed to function.
+
+```java
+>    ....
+>    int apple = 1; //an apple cost $1
+>    int orange = 3; //an apple cost $1
+>    ...
+>    int total = add(apple, orange);
+>    ...
+>    public static int add(int a, int b) {
+>       return false; 
+>    }
+> 
+```
+
+In lamest terms, we are passing the values of the variables into the 'add' function. The method returns the sum of both inputs, and the main program stores that value in a new variable, 'total'.
+
+
 ### Local vs Global Scope
 
 # Activity
