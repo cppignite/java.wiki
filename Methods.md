@@ -177,5 +177,6 @@ We can think of it as the int variable c only exists within the method; because 
 # Activity
 ### Guess the Number Game
 
+
 # Summary
 # Practice Problems
