@@ -13,7 +13,7 @@ An array is a group of like-typed variables that are referred to by a common nam
 
 An array declaration has two components: the type and the name. type declares the element type of the array. 
 
-java ```
+java```
 > public class Main{
 >  int[] numbers = ....;//the type is int, and the name is numbers
 >   ...
