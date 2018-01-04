@@ -23,7 +23,7 @@ java ```
 
 To **instantiate** an array, we also need to specify the size of the array. So as a recap:First, we must declare a variable of the desired array type. Second, we must allocate the memory that will hold the array, using new, and assign it to the array variable. 
 
-java ```
+```java
 > public class Main{
 >  int[] numbers = new int[20];//this int array has a size of 20, meaning it can hold 20 integers
 >}
@@ -31,7 +31,7 @@ java ```
 
 In a situation, where the size of the array and elements of the array are already known, array literals can be used. We essentially list out the array elements without specifying the size
 
-java ```
+```java
 > public class Main{
 >  int[] numbers = new int[]{1,2,3,4,5,6,7,8,9,10};//this int array has a size of 10, an the elements are 1-10
 >}
