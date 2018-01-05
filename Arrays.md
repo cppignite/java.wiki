@@ -104,7 +104,7 @@ Another way to process elements is to use the **foreach loop** or another name f
 
 Instead of taking 3 parameters in the for loop (beginning position, value to run to, update) (`for(int i = 0, i < arr.length; i++)`), this takes only two which takes (element type being processed : array used in the processing) (`for(double sum : arr)`).
 
-Note: the enhanced for loop accesses **all** elements sequentially so it's only useful if you're processing every single element in the array.
+**_Note:_** the enhanced for loop accesses **all** elements sequentially so it's only useful if you're processing every single element in the array.
 
 Here is an example of the same process done with the different loops:
 
