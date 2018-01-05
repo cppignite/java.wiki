@@ -54,36 +54,115 @@ In order to access an element from a declared array, you must use the array name
 1
 ```
 
-One very important note is that **array positions start at zero**.  Meaning if you have `int[] arr = new int[10]`, the size of the array is 10 with the positions for accessing elements being 0-9.
+Same thing goes for editing values within an array:
+
+```java 
+> int[] arr = {1, 2, 3}; //array size 3, name arr
+> arr[0] = 20; //changing 1st element to 20
+> System.out.println(arr[0]);
+
+20
+```
+
+One very important note is that **array positions start at zero**.  For example, if you have `int[] arr = new int[10]`, the size of the array is 10 with the positions for accessing elements being 0-9.
 
 If you tried to access the 10th element like so: `arr[10] = ...` an `ArrayIndexOutOfBoundsException` will be thrown.
 
 ![](http://i.imgur.com/jp3vtik.png)
 
-Here is another example of populating an array using a for loop and then changing a value.
+Now that we know how to access and edit array values, lets look into processing them.  Let's make a program that takes decimal numbers, prints them out, and outputs their average.
 
 ```java
 > public class Example {
 >    public static void main(String[] args) {
->       int[] arr = new int[10];
+>       double[] arr = {1.2, 3.2, 4.5, 0.3, 2}; //array size 5
+>       double avg = 0;
+>
+>       for(int i = 0; i < arr.length; i++) { //for loop that runs until i = length of the array
+>          System.out.println(arr[i]); //arr[0], arr[1], arr[2], ...
+>       }
 >       
->       for(int i = 0; i < arr.length; i++) {
->          arr[i] = i + 1; //populating the array with values 1-10
+>       for(int i = 0; i < arr.length; i++) { //sums up all elements
+>          avg += arr[i];
 >       }
 >
->       System.out.println("Stored value in position 3: " + arr[2]);
+>       avg = (avg/arr.length); //divides sum by # of elements
 >
->       arr[2] = 47; // Assigning new value to position 3
->
->       System.out.println("Stored value in position 3: " + arr[2]);
+>       System.out.println("Average: " + avg);
 >    }
 > }
 
-Stored value in position 3: 3
-Stored value in position 3: 47
+1.2
+3.2
+4.5
+0.3
+2.0
+Average: 2.24
 ```
 ### Foreach loop
+Another way to process elements is to use the **foreach loop** or another name for it is the **enhanced for loop**.
 
+Instead of taking 3 parameters in the for loop (beginning position, value to run to, update) (`for(int i = 0, i < arr.length; i++)`), this takes only two which takes (element type being processed : array used in the processing) (`for(double sum : arr)`).
+
+Note: the enhanced for loop accesses **all** elements sequentially so it's only useful if you're processing every single element in the array.
+
+Here is an example of the same process done with the different loops:
+
+```java
+> double[] arr = { 1.2, 1.3, 1.4 };
+> for(int i = 0; i < arr.length; i++) {
+>    System.out.println(arr[i]);
+> }
+
+1.2
+1.3
+1.4
+```
+
+And with the enhanced for loop:
+
+```java
+> double[] arr = { 1.2, 1.3, 1.4 };
+> for(double val : arr) {
+>    System.out.println(val);
+> }
+
+1.2
+1.3
+1.4
+```
+
+Here is the previous example rewritten using enhanced for loops:
+
+```java
+> public class Example {
+>    public static void main(String[] args) {
+>       double[] arr = {1.2, 3.2, 4.5, 0.3, 2}; //array size 5
+>       double avg = 0;
+>
+>       for(double val : arr) { //enhanced for loop to process all elements
+>          System.out.println(val); //val = arr[0], val = arr[1], val = arr[2], ...
+>       }
+>       
+>       for(double val : arr) { //sums up all elements
+>          avg += val;
+>       }
+>
+>       avg = (avg/arr.length); //divides sum by # of elements
+>
+>       System.out.println("Average: " + avg);
+>    }
+> }
+
+1.2
+3.2
+4.5
+0.3
+2.0
+Average: 2.24
+```
+
+So why use the enhanced for loop?  It's useful if you're going to process every single element in a given array, meaning you don't have to define the beginning and end in the parameters.  Also, in some cases, using an enhanced for loop can be more efficient than a standard one.
 ### Cloning/Copying
 
 ### Passing as arguments
