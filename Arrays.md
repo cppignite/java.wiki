@@ -2,7 +2,7 @@
 In this section we'll be going over using and processing arrays.  The array class is a powerful tool that allows us to store multiple values at once and as a result, allows us to return more than one value outside of a method for use.
 
 * [Declaring arrays](https://github.com/cppignite/java/wiki/Arrays#declaring-arrays)
-* [Accessing elements](https://github.com/cppignite/java/wiki/Arrays#accessing-elements)
+* [Accessing/Editing elements](https://github.com/cppignite/java/wiki/Arrays#accessing-elements)
 * [Foreach loop](https://github.com/cppignite/java/wiki/Arrays#foreach-loop)
 * [Cloning/Copying](https://github.com/cppignite/java/wiki/Arrays#cloningcopying)
 * [Passing as arguments](https://github.com/cppignite/java/wiki/Arrays#passing-as-arguments)
@@ -41,8 +41,47 @@ public class Main{
 }
 ```
 
-### Accessing elements
+### Accessing/Editing elements
+In the section above we learned how to declare an array with a specific size or with specific elements inside of it.  But how do we populate the empty array?  How do we change an already stored value within it?
 
+In order to access an element from a declared array, you must use the array name with the position of the value you want to access:
+
+```java 
+> int[] arr = {1, 2, 3}; //array size 3, name arr
+> int c = arr[0]; //storing 1 into variable c
+> System.out.println(c);
+
+1
+```
+
+One very important note is that **array positions start at zero**.  Meaning if you have `int[] arr = new int[10]`, the size of the array is 10 with the positions for accessing elements being 0-9.
+
+If you tried to access the 10th element like so: `arr[10] = ...` an `ArrayIndexOutOfBoundsException` will be thrown.
+
+![](http://i.imgur.com/jp3vtik.png)
+
+Here is another example of populating an array using a for loop and then changing a value.
+
+```java
+> public class Example {
+>    public static void main(String[] args) {
+>       int[] arr = new int[10];
+>       
+>       for(int i = 0; i < arr.length; i++) {
+>          arr[i] = i + 1; //populating the array with values 1-10
+>       }
+>
+>       System.out.println("Stored value in position 3: " + arr[2]);
+>
+>       arr[2] = 47; // Assigning new value to position 3
+>
+>       System.out.println("Stored value in position 3: " + arr[2]);
+>    }
+> }
+
+Stored value in position 3: 3
+Stored value in position 3: 47
+```
 ### Foreach loop
 
 ### Cloning/Copying
