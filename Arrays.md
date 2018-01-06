@@ -173,8 +173,8 @@ For example:
 ```java
 > public class Main{
 >    int[] array1 = {1,2,3,4,5,6,7,8,9,10};
->    int[] array2 = array1;
->    System.out.println(Arrays.toString(array2));
+>    int[] array2 = array1; //This is the process of shallow copying, array2 basically points to array1
+>    System.out.println(Arrays.toString(array2)); //Arrays.toString(nameOfArray) will print out the values of array
 > }
 
 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
@@ -189,7 +189,7 @@ For example:
 > public class Main{
 >    int[] array1 = {1,2,3,4,5,6,7,8,9,10};
 >    int[] array2 = array1;
->    array1[0] = 2;
+>    array1[0] = 2; //Because array2 points to array1, if array1 changes, array2 will reflect that
 >    System.out.println(Arrays.toString(array2));
 > }
 
@@ -205,10 +205,11 @@ For example:
 > public class Main{
 >    int[] array1 = {1,2,3,4,5,6,7,8,9,10};
 >    int[] array2 = new int[10];
->    for (int i = 0; i < 10; i++){
+>    //Use a for loop to copy the contents of array1 to array2, each array pointing to different references
+>    for (int i = 0; i < 10; i++){ 
 >       array2[i] = array1[i];
 >    }
->    array1[0] = 2;
+>    array1[0] = 2; //Since array2 points to a different reference point, changing array1 doesn't affect array2
 >    System.out.println(Arrays.toString(array2));
 > }
 
