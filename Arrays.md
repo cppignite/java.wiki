@@ -217,6 +217,40 @@ For example:
 ```
 
 ### Passing as arguments
+Say you want to give a method a existing array.
+You can easily pass the array as an argument.
+However, note that the method you want to pass the array to has to have the correct value type as a argument
+So if you want a method to receive a integer array as an argument you must create the method as:
+
+```java
+public methodName(int[] arrayName){
+}
+```
+
+The "int[]" is telling the program that it is expecting an integer type array.
+
+If you want to pass a string arrayyou would have to create the method like:
+
+```java
+public methodName(String[] arrayName){
+}
+```
+And so on for char[], double[], etc.
+
+A full coding example would go something like:
+
+```java
+> public class Main{
+>    int[] array1 = {1,2,3,4,5,6,7,8,9,10};
+>    arrayMethod(array1); //Pass a array1 as an argument to the method arrayMethod
+> }
+>
+> public class arrayMethod(int[] array){
+>    System.out.println(Arrays.toString(array));
+> }
+
+[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+```
 
 ### Returning arrays
 # Activity
