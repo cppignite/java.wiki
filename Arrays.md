@@ -171,7 +171,7 @@ Shallow copying refers to simply creating another reference to a value.
 
 For example:
 ```java
-> public class Main{
+> public static void main{
 >    int[] array1 = {1,2,3,4,5,6,7,8,9,10};
 >    int[] array2 = array1; //This is the process of shallow copying, array2 basically points to array1
 >    System.out.println(Arrays.toString(array2)); //Arrays.toString(nameOfArray) will print out the values of array
@@ -186,7 +186,7 @@ The reason is simple, because both array1 and array2 point to the same value, ch
 
 For example:
 ```java
-> public class Main{
+> public static void main{
 >    int[] array1 = {1,2,3,4,5,6,7,8,9,10};
 >    int[] array2 = array1;
 >    array1[0] = 2; //Because array2 points to array1, if array1 changes, array2 will reflect that
@@ -202,7 +202,7 @@ Deep copying refers to creating a new array and copying the values of the first 
 
 For example:
 ```java
-> public class Main{
+> public static void main{
 >    int[] array1 = {1,2,3,4,5,6,7,8,9,10};
 >    int[] array2 = new int[10];
 >    //Use a for loop to copy the contents of array1 to array2, each array pointing to different references
@@ -223,7 +223,7 @@ However, note that the method you want to pass the array to has to have the corr
 So if you want a method to receive a integer array as an argument you must create the method as:
 
 ```java
-public methodName(int[] arrayName){
+public static void methodName(int[] arrayName){
 }
 ```
 
@@ -232,7 +232,7 @@ The "int[]" is telling the program that it is expecting an integer type array.
 If you want to pass a string arrayyou would have to create the method like:
 
 ```java
-public methodName(String[] arrayName){
+public static void methodName(String[] arrayName){
 }
 ```
 And so on for char[], double[], etc.
@@ -240,12 +240,12 @@ And so on for char[], double[], etc.
 A full coding example would go something like:
 
 ```java
-> public class Main{
+> public static void main{
 >    int[] array1 = {1,2,3,4,5,6,7,8,9,10};
 >    arrayMethod(array1); //Pass a array1 as an argument to the method arrayMethod
 > }
 >
-> public class arrayMethod(int[] array){
+> public static void arrayMethod(int[] array){
 >    System.out.println(Arrays.toString(array));
 > }
 
@@ -257,13 +257,13 @@ Therefore, tempering a passed array will reflect that change back in the main me
 
 For example:
 ```java
-> public class Main{
+> public static void main{
 >    int[] array1 = {1,2,3,4,5,6,7,8,9,10};
 >    arrayMethod(array1); //Pass a array1 as an argument to the method arrayMethod
 >    System.out.println(Arrays.toString(array1); //Print array1
 > }
 >
-> public class arrayMethod(int[] array){
+> public static void arrayMethod(int[] array){
 >    array[0] = 2;
 > }
 
@@ -276,6 +276,38 @@ So the question is, what if we want to pass a array to a method, mess around wit
 the original back in the main method? Create a deep copy using a loop.
 
 ### Returning arrays
+To return an array, the method must first be configured to have the correct return type.
+Remember that in the previous examples, the method arguments were configured to receive a array type of either
+integer, String, etc. The same principle applies when returning.
+
+For example, to return an integer type array:
+```java
+public static int[] returnArrayMethod(){
+}
+```
+Afterwards, you must (obviously) state which array you wish to return using the "return" method.
+```java
+> public static int[] returnArrayMethod(){
+>   int[] arrayToReturn = {...};
+>   return arrayToReturn;
+> }
+```
+
+A full coding example where the main method receives a array from another method will be something like:
+```java
+> public static void main{
+>    int[] array1 = createArrayMethod(); //array1 will basically be created in createArrayMethod
+>    System.out.println(Arrays.toString(array1); //Print array1
+> }
+>
+> public static int[] createArrayMethod(){
+>    int[] array1 = {1,2,3,4,5,6,7,8,9,10}; //Create the array you wish to return
+>    return array1; //Return array using "return" method
+> }
+
+[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+```
+
 # Activity
 ### Program that asks for user to input data that is then sorted, outputted, and shows the min, the max, the mean, and standard deviation of the set.
 
