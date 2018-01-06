@@ -336,5 +336,3 @@ Bubble sort works by switching adjacent values if they are in the wrong order:
 ...
 
 Once this loops once, it loops again and again until all values are sorted in their proper order.
-# Summary
-# Practice Problems
