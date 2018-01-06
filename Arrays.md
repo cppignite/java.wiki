@@ -163,7 +163,57 @@ Average: 2.24
 ```
 
 So why use the enhanced for loop?  It's useful if you're going to process every single element in a given array, meaning you don't have to define the beginning and end in the parameters.  Also, in some cases, using an enhanced for loop can be more efficient than a standard one.
-### Cloning/Copying
+### Cloning/Copying 
+(I'm assuming this refers to shallow/deep copy, if not just erase and fix)
+Say you want another copy of a array, there are two ways to go about this.
+Shallow copying vs deep copying.
+Shallow copying refers to simply creating another reference to a value.
+
+For example:
+```java
+> public class Main{
+>    int[] array1 = {1,2,3,4,5,6,7,8,9,10};
+>    int[] array2 = array1;
+>    System.out.println(Arrays.toString(array2));
+> }
+
+[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+```
+Most of the time shallow copying is probably not what you want to do.
+The reason is simple, because both array1 and array2 point to the same value, changing one will change the other
+
+![](https://www.cs.utexas.edu/~scottm/images/deep_v1.gif)
+
+For example:
+```java
+> public class Main{
+>    int[] array1 = {1,2,3,4,5,6,7,8,9,10};
+>    int[] array2 = array1;
+>    array1[0] = 2;
+>    System.out.println(Arrays.toString(array2));
+> }
+
+[2, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+```
+
+Deep copying refers to creating a new array and copying the values of the first one over to the second one
+
+![](https://www.cs.utexas.edu/~scottm/images/deep_v3.gif)
+
+For example:
+```java
+> public class Main{
+>    int[] array1 = {1,2,3,4,5,6,7,8,9,10};
+>    int[] array2 = new int[10];
+>    for (int i = 0; i < 10; i++){
+>       array2[i] = array1[i];
+>    }
+>    array1[0] = 2;
+>    System.out.println(Arrays.toString(array2));
+> }
+
+[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+```
 
 ### Passing as arguments
 
