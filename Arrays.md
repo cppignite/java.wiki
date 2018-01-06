@@ -268,9 +268,12 @@ For example:
 > }
 
 [2, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+```
 Because the "array" in arrayMethod was pointing to array1, 
 tempering with it was the same as changing array1 back in the main method.
-```
+
+So the question is, what if we want to pass a array to a method, mess around with it, without harming
+the original back in the main method? Create a deep copy using a loop.
 
 ### Returning arrays
 # Activity
