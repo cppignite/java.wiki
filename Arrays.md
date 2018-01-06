@@ -164,10 +164,10 @@ Average: 2.24
 
 So why use the enhanced for loop?  It's useful if you're going to process every single element in a given array, meaning you don't have to define the beginning and end in the parameters.  Also, in some cases, using an enhanced for loop can be more efficient than a standard one.
 ### Cloning/Copying 
-(I'm assuming this refers to shallow/deep copy, if not just erase and fix)
 Say you want another copy of a array, there are two ways to go about this.
-Shallow copying vs deep copying.
-Shallow copying refers to simply creating another reference to a value.
+
+#### Shallow copying vs deep copying.
+**Shallow copying** refers to simply creating another reference to a value.
 
 For example:
 ```java
@@ -196,7 +196,7 @@ For example:
 [2, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 ```
 
-Deep copying refers to creating a new array and copying the values of the first one over to the second one
+**Deep copying** refers to creating a new array and copying the values of the first one over to the second one
 
 ![](https://www.cs.utexas.edu/~scottm/images/deep_v3.gif)
 
@@ -309,7 +309,32 @@ A full coding example where the main method receives a array from another method
 ```
 
 # Activity
-### Program that asks for user to input data that is then sorted, outputted, and shows the min, the max, the mean, and standard deviation of the set.
+Create a program that asks the user to input 5 decimal numbers.  Find the min, the max, and the average.
 
+```java
+Input 5 numbers, press enter after each number:
+5.5
+3.45
+3.14159
+2.718
+1.4142
+Min: 1.4142
+Max: 5.5
+Avg: 3.244758
+```
+
+Implement the bubble sorting algorithm to sort an array of 10 integer values.
+
+Bubble sort works by switching adjacent values if they are in the wrong order:
+
+{ **4**, **3**, 6, 1, 9 } -> { **3**, **4**, 6, 1, 9 }
+
+{ 3, **4**, **6**, 1, 9 } -> { 3, **4**, **6**, 1, 9 }
+
+{ 3, 4, **6**, **1**, 9 } -> { 3, 4, **1**, **6**, 9 }
+
+...
+
+Once this loops once, it loops again and again until all values are sorted in their proper order.
 # Summary
 # Practice Problems
