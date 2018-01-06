@@ -252,6 +252,26 @@ A full coding example would go something like:
 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 ```
 
+NOTE: Keep in mind that when you pass an array to a method you are passing the REFERENCE point.
+Therefore, tempering a passed array will reflect that change back in the main method.
+
+For example:
+```java
+> public class Main{
+>    int[] array1 = {1,2,3,4,5,6,7,8,9,10};
+>    arrayMethod(array1); //Pass a array1 as an argument to the method arrayMethod
+>    System.out.println(Arrays.toString(array1); //Print array1
+> }
+>
+> public class arrayMethod(int[] array){
+>    array[0] = 2;
+> }
+
+[2, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+Because the "array" in arrayMethod was pointing to array1, 
+tempering with it was the same as changing array1 back in the main method.
+```
+
 ### Returning arrays
 # Activity
 ### Program that asks for user to input data that is then sorted, outputted, and shows the min, the max, the mean, and standard deviation of the set.
