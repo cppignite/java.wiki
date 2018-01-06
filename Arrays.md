@@ -309,7 +309,7 @@ A full coding example where the main method receives a array from another method
 ```
 
 # Activity
-Create a program that asks the user to input 5 decimal numbers.  Find the min, the max, and the average.
+**Create a program that asks the user to input 5 decimal numbers.  Find the min, the max, and the average.**
 
 ```java
 Input 5 numbers, press enter after each number:
@@ -323,7 +323,7 @@ Max: 5.5
 Avg: 3.244758
 ```
 
-Implement the bubble sorting algorithm to sort an array of 10 integer values.
+**Implement the bubble sorting algorithm to sort an array of 10 integer values.**
 
 Bubble sort works by switching adjacent values if they are in the wrong order:
 
