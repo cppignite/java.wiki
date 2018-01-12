@@ -10,7 +10,7 @@ We have several lessons available for public use:
 * [3 - Methods](https://github.com/cppignite/java/wiki/Methods)
 * [4 - Arrays](https://github.com/cppignite/java/wiki/Arrays)
 * [5 - File I/O](https://github.com/cppignite/java/wiki/File-IO)
-* [6 - Classes/Objects](https://github.com/cppignite/java/wiki/Classes-Objects)
+* [6 - Classes/Objects](https://github.com/cppignite/java/wiki/Classes-and-Objects)
   * [6a - Additional Topics](https://github.com/cppignite/java/wiki/Additional-Topics)
 
 ### Contact
