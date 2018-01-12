@@ -7,4 +7,4 @@
 * [4 - Arrays](https://github.com/cppignite/java/wiki/Arrays)
 * [5 - File I/O](https://github.com/cppignite/java/wiki/File-I-O)
 * [6 - Classes/Objects](https://github.com/cppignite/java/wiki/Classes-Objects)
-  * [6a - Overloading/Overriding](https://github.com/cppignite/java/wiki/Overloading-Overriding)
+  * [6a - Additional Topics](https://github.com/cppignite/java/wiki/Overloading-Overriding)
