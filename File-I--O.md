@@ -1,7 +1,5 @@
 # Overview
 
-We'll get more into this through the section.
-
 # New Concepts
 ### Reading files
 
