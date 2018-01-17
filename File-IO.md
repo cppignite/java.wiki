@@ -110,7 +110,47 @@ test3
 ```
 
 ### Writing files
+Writing to files is similar to reading a file. However there are several differences. To start with, instead of using the scanner object, we use another object called the FileWriter which we will use to write to a file. Second, we don't need a while loop to read through the file, we can just use the _write_ method from FileWriter to write what we want. However, careful! Using the write method by itself will _overwrite_ contents of the file. If you want to _add_ (or append) to a file, we need to specify when creating the FileWriter object that you want to append to a file.
 
-### Some more examples
+### A Full Writing to File Example
+```java
+import java.io.File;
+import java.io.FileWriter;
 
+public class WriteFile {
+
+	public static void main(String[] args) {
+		
+		try {
+			File file = new File ("file.txt");
+                        //This will overwrite the contents of a file
+			FileWriter fileWriter = new FileWriter(file);
+                        //This will append to a file
+			FileWriter fileWriter2 = new FileWriter(file, true);
+			
+			fileWriter.write("hello!");
+			fileWriter2.write("hello2!");
+			
+                        //Like the scanner, the FileWriter object should also be closed to avoid future mishap
+			fileWriter.close();
+			fileWriter2.close();
+			
+		} catch (Exception e) {
+			System.out.println ("File not found");
+		}
+	}
+}
+hello!hello2!
+```
+
+Note that a new line will NOT be automatically inserted, you must specify a new line by using the "\n" at the end of the string!
+
+For example,
+```java
+   fileWriter.write("hello!\n");
+   fileWriter2.write("hello2!");
+
+hello!
+hello2!
+```
 # Activity
