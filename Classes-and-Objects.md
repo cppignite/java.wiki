@@ -158,6 +158,80 @@ class Main{
 ```
 
 ### Reminders of static
+ Static in Java can refer to several things, however here we shall talk about the two most important instance of when the static key word is used, a static variable and a static method. 
+
+Before moving on we should first explain the concept of what static does. Static is used for memory efficiency as anything that is declared static will be declared only once in the memory space. Or in others, any thing that is static will only have one instance of it.
+
+Let's look at what a static variable does. A variable that is declared static will be shared by other objects that also share a similar variable. For example let us look at a object called 'Student'. Student object may have variables that contain different values. Such as name, age, or address. However each student may also have a variable that is the same for everyone, such as the school they go to. In such case, rather than waste memory by allocating a separate space for individual school they attend, it would be better to allocate just one space for the school they attend to.
+
+For example:
+```java
+Class Student{
+   int age;
+   String name;
+   Static String school = "CPP";
+}
+```
+   If a object of the above class is created, each student object may have a different age and name variable, BUT, all student objects will have the same school variable that points to the same memory.
+
+The other use of static that is commonly used is static methods. A static method can be used even without a object being instantiated. Furthermore a static method can change the value of a static variable.
+
+For example:
+```java
+Class Student{
+   int age;
+   String name;
+   Static String school = "CPP";
+
+   static void changeSchool(){
+      school = "Harvard';
+   }
+}
+
+Class main(){
+   .
+   .
+   .
+   Student.changeSchool();
+}
+```
+
+   In the above code, despite not instantiating a object of type Student, we can still call the changeSchool method in the main class. However, note that the variable school will be changed for ALL Student objects! Yes ALL. Even Students who were created before the changeSChool method was called.
+
+Observe:
+For example:
+```java
+Class Student{
+   int age;
+   String name;
+   Static String school = "CPP";
+
+   static void changeSchool(){
+      school = "Harvard';
+   }
+
+   void printSchool(){
+      System.out.println(school);
+   }
+}
+
+Class main(){
+   .
+   .
+   .
+   Student a = new Student();
+   Student b = new Student();
+   a.changeSchool();
+   
+   a.printSchool();
+   b.printSchool();
+}
+
+Harvard
+Harvard
+```
+In the above example, the school variable for B was changed despite not calling b.changeSchool(). Because the school variable is static, all student objects share the same memory space for the school variable. Changing the variable for one object will still affect other Student objects.
+
 
 ### Reminders of scope
 
