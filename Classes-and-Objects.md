@@ -199,7 +199,6 @@ Class main(){
    In the above code, despite not instantiating a object of type Student, we can still call the changeSchool method in the main class. However, note that the variable school will be changed for ALL Student objects! Yes ALL. Even Students who were created before the changeSChool method was called.
 
 Observe:
-For example:
 ```java
 Class Student{
    int age;
