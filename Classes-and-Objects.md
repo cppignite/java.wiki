@@ -166,7 +166,7 @@ Let's look at what a static variable does. A variable that is declared static wi
 
 For example:
 ```java
-Class Student{
+class Student{
    int age;
    String name;
    Static String school = "CPP";
@@ -178,7 +178,7 @@ The other use of static that is commonly used is static methods. A static method
 
 For example:
 ```java
-Class Student{
+class Student{
    int age;
    String name;
    Static String school = "CPP";
@@ -188,7 +188,7 @@ Class Student{
    }
 }
 
-Class main(){
+class main(){
    .
    .
    .
@@ -200,7 +200,7 @@ Class main(){
 
 Observe:
 ```java
-Class Student{
+class Student{
    int age;
    String name;
    Static String school = "CPP";
@@ -214,7 +214,7 @@ Class Student{
    }
 }
 
-Class main(){
+class main(){
    .
    .
    .
@@ -263,7 +263,7 @@ The same applies for methods and classes as well. Variables declared within a me
 Note that global variables (variables that are declared inside a class but not within a method), can be seen by any other method as the scope of that variable is the entire class.
 
 ```java
-Class Scope{
+class Scope{
 
    int global = 10; //This variable can be seen anywhere within the Scope class 
 
