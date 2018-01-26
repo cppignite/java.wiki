@@ -233,6 +233,52 @@ In the above example, the school variable for B was changed despite not calling 
 
 
 ### Reminders of scope
+   Scope is used to define the spatial location of where a variable is visible. A simpler definition is, the space between where a variable can be used.
+
+Look at the following example:
+```java
+1 for (int i = 0; i < 10; i++){
+2    System.out.println(i);
+3 }
+4 System.out.println(i);
+
+ERROR
+```
+   Because the scope of int i is between lines 1 and 3, using the variable outside of it's scope will result in a error as the program does not know where the variable is. However it also means that the variable is basically free to be reassigned.
+
+For example:
+```java
+1 for (int i = 0; i < 10; i++){
+2    System.out.println(i);
+3 }
+4 double i = 10;
+5 System.out.println(i);
+
+10
+```
+   In the above example the variable i was 'recreated' as a double as the variable was no longer 'alive' outside of its scope.
+
+The same applies for methods and classes as well. Variables declared within a method or object cannot be viewed outside of its scope unless the variable is passed back.
+
+Note that global variables (variables that are declared inside a class but not within a method), can be seen by any other method as the scope of that variable is the entire class.
+
+```java
+Class Scope{
+
+   int global = 10; //This variable can be seen anywhere within the Scope class 
+
+   public static void main (String[] args){
+
+      int x = 5; //X can only be seen within scope2 normally
+      int y = 1; //
+      scope2(y);
+
+   static void scope2(int y){
+      /*Variable y is 'visible' because it was passed as a variable, however it's simply another variable with the same 
+      name that contains the same value as y. Variable X and it's data cannot be seen at all as it was not passed. However     
+      the global variable is still visible.*/
+   }
+}
 
 ### Inheritance
 
