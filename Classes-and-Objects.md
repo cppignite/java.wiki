@@ -214,7 +214,7 @@ class Student{
    }
 }
 
-class main(){
+class Main(){
    .
    .
    .
