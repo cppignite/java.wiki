@@ -279,6 +279,7 @@ Class Scope{
       the global variable is still visible.*/
    }
 }
+```
 
 ### Inheritance
 
